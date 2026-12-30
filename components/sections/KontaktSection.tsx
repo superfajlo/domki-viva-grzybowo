@@ -1,6 +1,5 @@
 import { ContactForm } from "@/components/ContactForm";
 import { FajneWczasyVerificationCard } from "@/components/FajneWczasyVerification";
-import { NocowaniePlBadge } from "@/components/NocowaniePlBadge";
 import { CONTACT } from "@/lib/site";
 import Link from "next/link";
 
@@ -112,8 +111,6 @@ export function KontaktSection() {
             </div>
 
             <FajneWczasyVerificationCard />
-
-            <NocowaniePlBadge variant="card" />
 
             <div className="flex min-h-64 flex-1 flex-col overflow-hidden rounded-2xl border border-sand-dark bg-surface shadow-md lg:min-h-0">
               <iframe
