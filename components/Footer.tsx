@@ -1,5 +1,4 @@
 import { LogoBrand } from "@/components/LogoBrand";
-import { FooterNocowanieBadge } from "@/components/FooterNocowanieBadge";
 import { CONTACT, NAV_ITEMS, SEO_KEYWORDS } from "@/lib/site";
 import Link from "next/link";
 
@@ -46,8 +45,6 @@ export function Footer() {
             </p>
           </div>
         </div>
-
-        <FooterNocowanieBadge />
 
         <p className="mt-6 border-t border-white/10 pt-5 text-center text-xs text-cream/70">
           © {new Date().getFullYear()} Domki Viva Grzybowo. Wszelkie prawa zastrzeżone.
